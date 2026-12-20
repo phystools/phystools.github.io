@@ -188,3 +188,46 @@
   border: none !important;
   box-shadow: none !important;
 }
+
+/* Desktop Collapsible Sidebar Toggle (mobile uses Starlight's built-in drawer) */
+.title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pt-sidebar-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sl-color-gray-3);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.pt-sidebar-toggle:hover {
+  background: var(--pt-surface-soft);
+  color: var(--sl-color-gray-1);
+}
+
+@media (min-width: 50rem) {
+  .pt-sidebar-toggle {
+    display: inline-flex;
+  }
+  html.pt-sidebar-collapsed {
+    --sl-sidebar-width: 0px !important;
+  }
+  html.pt-sidebar-collapsed nav.sidebar {
+    display: none !important;
+  }
+  html.pt-sidebar-collapsed .main-frame {
+    padding-inline-start: 0 !important;
+  }
+}
