@@ -1,47 +1,190 @@
-/* Unified Modern Minimalist Astro Starlight Design System (phystools) */
+/* Unified Soft Minimalist Astro Starlight Design System (phystools)
+ * - Google Roboto + Roboto Mono typography matching all seaborn charts
+ * - Soft, desaturated, eye-friendly contrast in both light (#FFFFFF) & dark (#181A20)
+ * - Borderless tonal cards/tiles & LinkedIn-matched transparent SVG logos
+ */
 
 :root {
-  --sl-font: 'Inter', system-ui, -apple-system, sans-serif;
-  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sl-font: 'Roboto', system-ui, -apple-system, sans-serif;
+  --sl-font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* Dark mode — clean zinc + electric indigo */
-  --sl-color-accent-low: #1e1b4b;
-  --sl-color-accent: #6366f1;
-  --sl-color-accent-high: #c7d2fe;
+  /* Soft Dark Mode — calm slate-graphite + muted periwinkle-indigo */
+  --sl-color-bg: #181a20;
+  --sl-color-bg-nav: #181a20;
+  --sl-color-bg-sidebar: #1c1f26;
+  --sl-color-white: #dce0e8;
+  --sl-color-gray-1: #dce0e8;
+  --sl-color-gray-2: #b4bccb;
+  --sl-color-gray-3: #8a92a3;
+  --sl-color-hairline-light: #242832;
+  --sl-color-hairline-shade: #242832;
+  --sl-color-accent-low: #202438;
+  --sl-color-accent: #8f9ceb;
+  --sl-color-accent-high: #c5cdf7;
+
+  --pt-surface-soft: #20232b;
+  --pt-surface-hover: #272b35;
+  --pt-icon-bg: #262a3d;
+  --pt-btn-primary: #6c7ae0;
+  --pt-btn-primary-hover: #7c89e8;
 }
 
 :root[data-theme='light'] {
-  --sl-color-accent-low: #eef2ff;
-  --sl-color-accent: #4f46e5;
-  --sl-color-accent-high: #312e81;
+  /* Soft Light Mode — pure white canvas + gentle slate charcoal (zero harsh black) */
   --sl-color-bg: #ffffff;
   --sl-color-bg-nav: #ffffff;
-  --sl-color-bg-sidebar: #fafafa;
+  --sl-color-bg-sidebar: #fafbfe;
+  --sl-color-white: #2d3139;
+  --sl-color-gray-1: #2d3139;
+  --sl-color-gray-2: #444b57;
+  --sl-color-gray-3: #667085;
+  --sl-color-hairline-light: #f0f2f6;
+  --sl-color-hairline-shade: #f0f2f6;
+  --sl-color-accent-low: #f0f2fc;
+  --sl-color-accent: #5c6bc0;
+  --sl-color-accent-high: #45529c;
+
+  --pt-surface-soft: #f6f7fa;
+  --pt-surface-hover: #edf0f6;
+  --pt-icon-bg: #eef0fa;
+  --pt-btn-primary: #5c6bc0;
+  --pt-btn-primary-hover: #4e5db0;
 }
 
+/* Pure solid canvas on splash pages — zero colored hero gradient behind images */
+[data-has-hero] .page {
+  background: var(--sl-color-bg) !important;
+}
+
+/* Navbar LinkedIn-matched [Robot] phystools SVG lockup */
 .site-title img {
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
-  border-radius: 6px;
+  height: 2.05rem;
+  width: auto;
+  border: none !important;
+  background: transparent !important;
 }
 
-.hero img {
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
-  border-radius: 20px;
-  background: #ffffff;
-  padding: 16px;
-  border: 1px solid var(--sl-color-hairline-light);
-  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
-  max-width: 240px !important;
+/* Minimalist Hero Banner matching the LinkedIn post logo */
+.pt-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  padding: 2rem 0 2.25rem 0;
 }
 
-[data-theme='dark'] .hero img {
-  background: #18181b;
-  border-color: #27272a;
+.pt-hero-copy {
+  flex: 1 1 380px;
+}
+
+.pt-hero-wordmark {
+  display: block;
+  height: 3.1rem;
+  width: auto;
+  max-width: 100%;
+  margin: 0 0 1.15rem 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.pt-hero-copy p {
+  font-size: 1.08rem;
+  color: var(--sl-color-gray-2);
+  margin: 0 0 1.5rem 0;
+  line-height: 1.65;
+  max-width: 56ch;
+}
+
+.pt-hero-robot {
+  width: 184px !important;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  flex-shrink: 0;
+}
+
+.pt-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.pt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.64rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  border: none !important;
+  color: var(--sl-color-gray-1) !important;
+  background: var(--pt-surface-soft);
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+.pt-btn:hover {
+  transform: translateY(-1px);
+  background: var(--pt-surface-hover);
+}
+
+.pt-btn--primary {
+  background: var(--pt-btn-primary);
+  color: #ffffff !important;
+}
+
+.pt-btn--primary:hover {
+  background: var(--pt-btn-primary-hover);
+}
+
+/* Light/dark automatic logo switching */
+.pt-logo-dark {
+  display: none !important;
+}
+.pt-logo-light {
+  display: block;
+}
+:root[data-theme='dark'] .pt-logo-light {
+  display: none !important;
+}
+:root[data-theme='dark'] .pt-logo-dark {
+  display: block !important;
+}
+
+/* Borderless tonal tiles for Starlight Card & LinkCard */
+.card,
+.sl-link-card {
+  border: none !important;
+  background-color: var(--pt-surface-soft) !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.sl-link-card:hover {
+  border: none !important;
+  background-color: var(--pt-surface-hover) !important;
+  transform: translateY(-1px);
+}
+
+.card .icon {
+  border: none !important;
+  background-color: var(--pt-icon-bg) !important;
+  border-radius: 8px;
+}
+
+.starlight-aside {
+  border: none !important;
+  border-radius: 12px;
 }
 
 .sl-markdown-content img {
-  border-radius: 10px;
-  border: 1px solid var(--sl-color-hairline-light);
+  border: none !important;
+  box-shadow: none !important;
 }

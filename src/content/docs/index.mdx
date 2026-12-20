@@ -2,26 +2,25 @@
 title: phystools
 description: Hardware-roofline GPU physics simulators, robotics & RL tools.
 template: splash
-hero:
-  tagline: Open-source hardware-roofline physics simulators, robotics toolchains, and GPU-native reinforcement learning libraries — built for human engineers and AI coding agents.
-  image:
-    file: ../../assets/robot-logo.svg
-    alt: phystools cute pixel-art robot mascot
-  actions:
-    - text: Explore Projects
-      link: /projects/
-      icon: right-arrow
-    - text: Chrono Docs
-      link: https://phystools.github.io/Chrono/
-      icon: external
-      variant: secondary
-    - text: GitHub Org
-      link: https://github.com/phystools
-      icon: github
-      variant: minimal
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<div class="pt-hero">
+  <div class="pt-hero-copy">
+    <img class="pt-hero-wordmark pt-logo-light" src="/assets/phystools-wordmark-light.svg" alt="phystools" />
+    <img class="pt-hero-wordmark pt-logo-dark" src="/assets/phystools-wordmark-dark.svg" alt="phystools" />
+    <p>
+      Open-source hardware-roofline physics simulators, robotics toolchains, and GPU-native reinforcement learning libraries — built for human engineers and AI coding agents.
+    </p>
+    <div class="pt-cta-row">
+      <a class="pt-btn pt-btn--primary" href="/projects/">Explore Projects &rarr;</a>
+      <a class="pt-btn" href="https://phystools.github.io/Chrono/">Chrono Docs</a>
+      <a class="pt-btn" href="https://github.com/phystools">GitHub Org</a>
+    </div>
+  </div>
+  <img class="pt-hero-robot" src="/assets/robot-logo.svg" alt="phystools pixel-art robot mascot" />
+</div>
 
 ## Featured Projects
 
@@ -48,7 +47,7 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
     Lossless branch-slot kinematic compression (`19.5×`), Wave32 AoSoA32 layouts, 12-float packed contacts, and cache-aware tiling down to `256 MiB` CPU integrated GPUs.
   </Card>
   <Card title="Human + Agentic Sim2Real" icon="open-book">
-    Every project ships Beginner & Advanced human documentation alongside `AGENTS.md`, `AGENT_GUIDE.md`, and deterministic verification suites for autonomous AI coding agents.
+    Every project ships Beginner &amp; Advanced human documentation alongside `AGENTS.md`, `AGENT_GUIDE.md`, and deterministic verification suites for autonomous AI coding agents.
   </Card>
   <Card title="Open Source Under MITNC-1.0" icon="document">
     All repositories under `phystools` are open-sourced under the **MIT + NO CLAUDE License (`MITNC-1.0`)**. Issues, PRs, benchmarks, and spinoffs are welcome.

@@ -5,7 +5,7 @@ description: "Verbatim MIT + NO CLAUDE License (MITNC-1.0) for all phystools pro
 
 `SPDX-License-Identifier: LicenseRef-MITNC-1.0`
 
-Chrono is open-sourced by **phystools** under the **MIT + NO CLAUDE License (`MITNC-1.0`)**.
+All projects under **phystools** (including Chrono) are open-sourced under the **MIT + NO CLAUDE License (`MITNC-1.0`)**.
 
 ```text
 MIT + NO CLAUDE License (MITNC-1.0)

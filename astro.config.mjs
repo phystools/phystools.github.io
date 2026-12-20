@@ -8,8 +8,10 @@ export default defineConfig({
       title: 'phystools',
       description: 'Hardware-roofline GPU physics simulators, robotics & RL tools.',
       logo: {
-        src: './src/assets/robot-logo.svg',
-        alt: 'phystools pixel-art robot logo',
+        light: './src/assets/phystools-lockup-light.svg',
+        dark: './src/assets/phystools-lockup-dark.svg',
+        replacesTitle: true,
+        alt: 'phystools',
       },
       favicon: '/favicon.svg',
       social: [
@@ -29,7 +31,7 @@ export default defineConfig({
           tag: 'link',
           attrs: {
             rel: 'stylesheet',
-            href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap',
+            href: 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap',
           },
         },
         { tag: 'meta', attrs: { property: 'og:image', content: 'https://phystools.github.io/og-image.png' } },
