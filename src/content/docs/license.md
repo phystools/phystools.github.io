@@ -1,4 +1,7 @@
-# License — MIT + NO CLAUDE License (MITNC-1.0)
+---
+title: "License (MITNC-1.0)"
+description: "Verbatim MIT + NO CLAUDE License (MITNC-1.0) for all phystools projects."
+---
 
 `SPDX-License-Identifier: LicenseRef-MITNC-1.0`
 

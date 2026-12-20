@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/phystools_robot_avatar.png" alt="phystools Cute Pixel-Art Robot Logo" width="140" />
+  <img src="public/assets/phystools_robot_avatar.png" alt="phystools Cute Pixel-Art Robot Logo" width="140" />
 </p>
 
 <h1 align="center">phystools</h1>

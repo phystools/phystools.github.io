@@ -1,0 +1,56 @@
+---
+title: phystools
+description: Hardware-roofline GPU physics simulators, robotics & RL tools.
+template: splash
+hero:
+  tagline: Open-source hardware-roofline physics simulators, robotics toolchains, and GPU-native reinforcement learning libraries — built for human engineers and AI coding agents.
+  image:
+    file: ../../assets/robot-logo.svg
+    alt: phystools cute pixel-art robot mascot
+  actions:
+    - text: Explore Projects
+      link: /projects/
+      icon: right-arrow
+    - text: Chrono Docs
+      link: https://phystools.github.io/Chrono/
+      icon: external
+      variant: secondary
+    - text: GitHub Org
+      link: https://github.com/phystools
+      icon: github
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Featured Projects
+
+<CardGrid>
+  <LinkCard
+    title="Chrono v1.0 — Multi-Vendor GPU Physics & RL SDK"
+    description="Drop-in MuJoCo 4.1 MJCF compatibility across NVIDIA CUDA, AMD ROCm, Apple Metal 3/4, and 256 MiB iGPUs. Up to 26.9× faster raw physics (T4) and 382× faster E2E RL (4× H100) vs. MuJoCo-Warp 4.1."
+    href="https://phystools.github.io/Chrono/"
+  />
+  <LinkCard
+    title="Chrono Studio — Sim2Sim & Pipeline Translator"
+    description="Zero-dependency local web GUI & CLI to inspect MJCF robots, translate rsl_rl / mjlab / Isaac Lab pipelines, export fused ONNX policies, and run sub-millimeter MuJoCo parity checks."
+    href="https://phystools.github.io/Chrono/guides/studio/"
+  />
+</CardGrid>
+
+## Engineering Principles
+
+<CardGrid>
+  <Card title="True Multi-Vendor Silicon" icon="rocket">
+    Single-source GPU kernels targeting NVIDIA CUDA (`sm_75..sm_120`), AMD ROCm (RDNA2/3/4, CDNA, APUs), and Apple Silicon Metal 3/4 with `72/72` cross-backend ABI parity.
+  </Card>
+  <Card title="Roofline-First Compression" icon="setting">
+    Lossless branch-slot kinematic compression (`19.5×`), Wave32 AoSoA32 layouts, 12-float packed contacts, and cache-aware tiling down to `256 MiB` CPU integrated GPUs.
+  </Card>
+  <Card title="Human + Agentic Sim2Real" icon="open-book">
+    Every project ships Beginner & Advanced human documentation alongside `AGENTS.md`, `AGENT_GUIDE.md`, and deterministic verification suites for autonomous AI coding agents.
+  </Card>
+  <Card title="Open Source Under MITNC-1.0" icon="document">
+    All repositories under `phystools` are open-sourced under the **MIT + NO CLAUDE License (`MITNC-1.0`)**. Issues, PRs, benchmarks, and spinoffs are welcome.
+  </Card>
+</CardGrid>

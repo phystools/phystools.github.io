@@ -1,0 +1,47 @@
+/* Unified Modern Minimalist Astro Starlight Design System (phystools) */
+
+:root {
+  --sl-font: 'Inter', system-ui, -apple-system, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Dark mode — clean zinc + electric indigo */
+  --sl-color-accent-low: #1e1b4b;
+  --sl-color-accent: #6366f1;
+  --sl-color-accent-high: #c7d2fe;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #eef2ff;
+  --sl-color-accent: #4f46e5;
+  --sl-color-accent-high: #312e81;
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #fafafa;
+}
+
+.site-title img {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border-radius: 6px;
+}
+
+.hero img {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border-radius: 20px;
+  background: #ffffff;
+  padding: 16px;
+  border: 1px solid var(--sl-color-hairline-light);
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+  max-width: 240px !important;
+}
+
+[data-theme='dark'] .hero img {
+  background: #18181b;
+  border-color: #27272a;
+}
+
+.sl-markdown-content img {
+  border-radius: 10px;
+  border: 1px solid var(--sl-color-hairline-light);
+}

@@ -1,0 +1,25 @@
+---
+title: Projects Directory
+description: All open-source projects maintained under the phystools organization.
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+All open-source projects under **[phystools](https://github.com/phystools)** share a unified **Astro Starlight** documentation system and the **`MITNC-1.0`** license.
+
+## Active Repositories
+
+| Project | Focus | Release | Documentation | Repository |
+|---|---|---|---|---|
+| **Chrono** | Multi-Vendor GPU Physics Simulator & Standalone PPO/DDP RL SDK | `v1.0.0` | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
+
+## Quick Navigation — Chrono
+
+<CardGrid>
+  <LinkCard title="Chrono Home & Quickstart" description="Install, build for CUDA/ROCm/Metal, and run drop-in MuJoCo physics in 5 lines." href="https://phystools.github.io/Chrono/" />
+  <LinkCard title="Beginner's Guide" description="Plain-English walkthrough of GPU physics, RL, compression, and Sim2Sim transfer." href="https://phystools.github.io/Chrono/guides/beginner/" />
+  <LinkCard title="Advanced & Porting Guide" description="Memory compression layouts, per-silicon tuning matrix, and migration from rsl_rl / mjlab / Isaac Lab." href="https://phystools.github.io/Chrono/guides/advanced/" />
+  <LinkCard title="Benchmarks & Roofline" description="Verified speedups vs. CUDA-graphed mujoco-warp 4.1.0 across Tesla T4, RX 6800S, and 1×/4× H100." href="https://phystools.github.io/Chrono/benchmarks/" />
+  <LinkCard title="Chrono Studio (GUI & CLI)" description="MJCF inspector, pipeline translator, ONNX exporter, and live MuJoCo parity checker." href="https://phystools.github.io/Chrono/guides/studio/" />
+  <LinkCard title="AI Agents & C-ABI Reference" description="Machine-readable SDK signatures, env vars, and cross-backend lockstep invariants." href="https://phystools.github.io/Chrono/reference/agent-guide/" />
+</CardGrid>
