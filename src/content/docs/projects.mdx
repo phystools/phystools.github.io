@@ -1,6 +1,6 @@
 ---
 title: Projects Directory
-description: All open-source projects maintained under the phystools organization.
+description: All open-source projects, multi-simulator converters, and roadmap initiatives under the phystools organization.
 ---
 
 import { LinkCard, CardGrid } from '@astrojs/starlight/components';
@@ -11,15 +11,23 @@ All open-source projects under **[phystools](https://github.com/phystools)** sha
 
 | Project | Focus | Release | Documentation | Repository |
 |---|---|---|---|---|
-| **Chrono** | Multi-Vendor GPU Physics Simulator & Standalone PPO/DDP RL SDK | `v1.0.0` | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
+| **Chrono** | Multi-Vendor GPU Rigid, Soft-Body &amp; Cloth Physics, 1-Line Multi-Sim Conversion &amp; Standalone RL SDK | `v2.1 / v3.0-alpha` | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
 
 ## Quick Navigation — Chrono
 
 <CardGrid>
-  <LinkCard title="Chrono Home & Quickstart" description="Install, build for CUDA/ROCm/Metal, and run drop-in MuJoCo physics in 5 lines." href="https://phystools.github.io/Chrono/" />
-  <LinkCard title="Beginner's Guide" description="Plain-English walkthrough of GPU physics, RL, compression, and Sim2Sim transfer." href="https://phystools.github.io/Chrono/guides/beginner/" />
-  <LinkCard title="Advanced & Porting Guide" description="Memory compression layouts, per-silicon tuning matrix, and migration from rsl_rl / mjlab / Isaac Lab." href="https://phystools.github.io/Chrono/guides/advanced/" />
-  <LinkCard title="Benchmarks & Roofline" description="Verified speedups vs. CUDA-graphed mujoco-warp 4.1.0 across Tesla T4, RX 6800S, and 1×/4× H100." href="https://phystools.github.io/Chrono/benchmarks/" />
-  <LinkCard title="Chrono Studio (GUI & CLI)" description="MJCF inspector, pipeline translator, ONNX exporter, and live MuJoCo parity checker." href="https://phystools.github.io/Chrono/guides/studio/" />
-  <LinkCard title="AI Agents & C-ABI Reference" description="Machine-readable SDK signatures, env vars, and cross-backend lockstep invariants." href="https://phystools.github.io/Chrono/reference/agent-guide/" />
+  <LinkCard title="Chrono Home & Quickstart" description="Install, build for CUDA/ROCm/Metal, and run drop-in MuJoCo / PhysX / Newton physics in 5 lines." href="https://phystools.github.io/Chrono/" />
+  <LinkCard title="Beginner's Guide & Multi-Sim Conversion" description="Step-by-step tutorial: 1-click Colab, chrono-convert (PhysX USD, Newton, URDF, SDF), GPU PPO, and V3 soft bodies & cloth." href="https://phystools.github.io/Chrono/guides/beginner/" />
+  <LinkCard title="V3 Soft Bodies & Cloth (Lean-Verified)" description="Matrix-free GPU Stable Neo-Hookean soft bodies, ISA-aerodynamic cloth, interleaved XPBD contact, two-way rigid coupling & 8,640-tet stress tests." href="https://phystools.github.io/Chrono/guides/v3-soft-body-and-cloth/" />
+  <LinkCard title="Accurate Physics, ChronoDR & 189 Lean 4 Proofs" description="Dual-fidelity --light / --accurate modes, GPU-native Domain Randomization, and 189 zero-sorry Lean 4 theorems." href="https://phystools.github.io/Chrono/guides/v2-physics-and-verification/" />
+  <LinkCard title="Advanced & Porting Guide (PhysX / Newton / Brax)" description="Lossless compression layouts, per-silicon tuning matrix, and 1-line migration from PhysX USD, Newton/Warp, MuJoCo-Warp, Brax, rsl_rl & Isaac Lab." href="https://phystools.github.io/Chrono/guides/advanced/" />
+  <LinkCard title="Benchmarks & Community GPU Leaderboard" description="Verified throughput across RTX PRO 6000 Blackwell (46.48M/s), L4 (14.29M/s), 1×/4× H100, RX 6800S & Tesla T4." href="https://phystools.github.io/Chrono/leaderboard/" />
+  <LinkCard title="Chrono Studio (GUI & CLI)" description="Visual inspector, pipeline translator, bench CSV motor Sys-ID, ONNX exporter, and live Sim2Sim parity checker." href="https://phystools.github.io/Chrono/guides/studio/" />
+  <LinkCard title="AI Agents & C-ABI Reference" description="Machine-readable SDK signatures, env vars, and 82/82 cross-backend lockstep invariants." href="https://phystools.github.io/Chrono/reference/agent-guide/" />
 </CardGrid>
+
+## Version Roadmap (V3 → V4+)
+
+- **V2.1 (Shipped):** Many-contact Delassus tier & overflow hardening (`4..44` contacts/env), RTX PRO 6000 Blackwell (`sm_120`) roofline support, and 1-line **PhysX USD / Newton / MuJoCo-Warp / Brax** importers.
+- **V3.0 (Shipped — Alpha):** Lean-verified (`189` theorems) matrix-free GPU **Stable Neo-Hookean soft bodies** &amp; **ISA-aerodynamic cloth** with interleaved XPBD contact projection, exact two-way rigid coupling, and PhysX Deformable USD / Newton soft-body importers.
+- **V4.0+ (Planned — Render2Sim2Real &amp; Beyond-PPO Model Compatibility):** Batched GPU **Render2Sim2Real** visual/RGB-D/segmentation/tactile rendering coupled directly to GPU physics state, plus first-class model-agnostic training &amp; online evaluation adapters for **VLAs (Vision-Language-Action models)**, **VLMs**, **Diffusion / Flow-Matching Policies**, **Off-Policy RL (SAC / TD3 / Dreamer)**, and **World Models** — continuing across releases so Chrono powers any policy architecture, not just PPO.

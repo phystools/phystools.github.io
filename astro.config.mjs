@@ -57,8 +57,11 @@ export default defineConfig({
           collapsed: false,
           items: [
             { label: 'Chrono Overview ↗', link: 'https://phystools.github.io/Chrono/' },
-            { label: "Beginner's Guide ↗", link: 'https://phystools.github.io/Chrono/guides/beginner/' },
-            { label: 'Benchmarks & Roofline ↗', link: 'https://phystools.github.io/Chrono/benchmarks/' },
+            { label: "Beginner's Guide & Conversion ↗", link: 'https://phystools.github.io/Chrono/guides/beginner/' },
+            { label: 'V3 Soft Bodies & Cloth ↗', link: 'https://phystools.github.io/Chrono/guides/v3-soft-body-and-cloth/' },
+            { label: 'Accurate Physics & 189 Proofs ↗', link: 'https://phystools.github.io/Chrono/guides/v2-physics-and-verification/' },
+            { label: 'Porting (PhysX / Newton / Brax) ↗', link: 'https://phystools.github.io/Chrono/guides/advanced/' },
+            { label: 'Benchmarks & Leaderboard ↗', link: 'https://phystools.github.io/Chrono/leaderboard/' },
             { label: 'Chrono Studio ↗', link: 'https://phystools.github.io/Chrono/guides/studio/' },
           ],
         },
