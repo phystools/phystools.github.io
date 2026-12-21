@@ -5,7 +5,7 @@
 <h1 align="center">phystools</h1>
 
 <p align="center">
-  <strong>Hardware-Roofline GPU Rigid, Soft-Body &amp; Cloth Physics Simulators, Multi-Sim Converters &amp; Robotics/AI Training Tools</strong><br>
+  <strong>Hardware-Roofline GPU Rigid, Soft-Body, Cloth &amp; Render2Sim2Real Physics Simulators, Multi-Sim Converters &amp; Zero-Copy Embodied-AI Toolchains</strong><br>
   <a href="https://phystools.github.io/"><strong>Master Documentation Portal &rarr; phystools.github.io</strong></a>
 </p>
 
@@ -15,7 +15,7 @@
 
 | Project | Description | Docs | Repository |
 |---|---|---|---|
-| **Chrono** (`v2.1 / v3.0-alpha`) | Multi-vendor GPU rigid-body, Lean-verified soft-body &amp; cloth physics simulator (`82/82` CUDA/ROCm/Metal kernels, `189` Lean 4 proofs), 1-line multi-sim converter (PhysX USD, Newton, MuJoCo-Warp, Brax, URDF, SDF), standalone PPO/DDP &amp; V4+ Render2Sim2Real/VLA/VLM roadmap | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
+| **Chrono** (`v4.1-alpha`) | Multi-vendor GPU rigid-body, Lean-verified soft-body &amp; cloth, and fast-path PBR Render2Sim2Real simulator (`87/87` CUDA/ROCm/Metal zero-spill kernels, `213` Lean 4 proofs, `2.32M FPS` Blackwell RGB-D raycasting), 1-line multi-sim converter (PhysX USD, Newton, MuJoCo-Warp, Brax, URDF, SDF), standalone PPO/DDP &amp; Zero-Copy 6-Family Non-PPO Model Zoo + `Qwen2.5-VL` Eval | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
 
 ## License
 

@@ -6,7 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'phystools',
-      description: 'Hardware-roofline GPU physics simulators, robotics & RL tools.',
+      description: 'Hardware-roofline GPU rigid, soft-body, cloth & Render2Sim2Real physics simulators and zero-copy embodied-AI toolchains.',
       logo: {
         light: './src/assets/phystools-lockup-light.svg',
         dark: './src/assets/phystools-lockup-dark.svg',
@@ -37,7 +37,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image', content: 'https://phystools.github.io/og-image.png' } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
-        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'phystools — Hardware-roofline GPU physics & RL tools' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'phystools — Hardware-roofline GPU physics & embodied-AI tools' } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://phystools.github.io/og-image.png' } },
         { tag: 'script', attrs: { type: 'module', src: '/enhance.js' } },
@@ -58,8 +58,10 @@ export default defineConfig({
           items: [
             { label: 'Chrono Overview ↗', link: 'https://phystools.github.io/Chrono/' },
             { label: "Beginner's Guide & Conversion ↗", link: 'https://phystools.github.io/Chrono/guides/beginner/' },
+            { label: 'V4.1 Render2Sim2Real & Model Zoo ↗', link: 'https://phystools.github.io/Chrono/guides/v4-render2sim2real/' },
+            { label: '9-Silicon Architecture Audit ↗', link: 'https://phystools.github.io/Chrono/guides/architecture-audit/' },
             { label: 'V3 Soft Bodies & Cloth ↗', link: 'https://phystools.github.io/Chrono/guides/v3-soft-body-and-cloth/' },
-            { label: 'Accurate Physics & 189 Proofs ↗', link: 'https://phystools.github.io/Chrono/guides/v2-physics-and-verification/' },
+            { label: 'Accurate Physics & 213 Proofs ↗', link: 'https://phystools.github.io/Chrono/guides/v2-physics-and-verification/' },
             { label: 'Porting (PhysX / Newton / Brax) ↗', link: 'https://phystools.github.io/Chrono/guides/advanced/' },
             { label: 'Benchmarks & Leaderboard ↗', link: 'https://phystools.github.io/Chrono/leaderboard/' },
             { label: 'Chrono Studio ↗', link: 'https://phystools.github.io/Chrono/guides/studio/' },
