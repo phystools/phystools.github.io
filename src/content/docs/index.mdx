@@ -16,6 +16,8 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
     </p>
     <div class="pt-cta-row">
       <a class="pt-btn pt-btn--primary" href="/projects/">Explore Projects &rarr;</a>
+      <a class="pt-btn" href="https://github.com/phystools/Chrono">Chrono v4.2</a>
+      <a class="pt-btn" href="https://github.com/phystools/ChronoEngine">ChronoEngine v0.1</a>
       <a class="pt-btn" href="https://colab.research.google.com/github/phystools/Chrono/blob/main/examples/chrono_v4_non_ppo_fast_training.ipynb">1-Click Colab: Non-PPO &#8599;</a>
       <a class="pt-btn" href="https://colab.research.google.com/github/phystools/Chrono/blob/main/examples/chrono_v4_softbody_and_vlm_eval.ipynb">1-Click Colab: Soft Body &amp; VLM &#8599;</a>
       <a class="pt-btn" href="https://phystools.github.io/Chrono/">Chrono Docs</a>
@@ -29,13 +31,18 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
 <CardGrid>
   <LinkCard
-    title="Chrono v4.1 — Multi-Vendor GPU Physics & Render2Sim2Real"
-    description="Single-source CUDA (sm_75..sm_120), ROCm, Apple Metal 3/4 & 256 MiB iGPU engine (87/87 kernels, 0B spills). Hits 46.48M env-steps/s on RTX PRO 6000 Blackwell, 14.29M on L4, and 382× faster E2E RL on 4× H100."
+    title="Chrono v4.2 — Multi-Vendor GPU Physics & Render2Sim2Real"
+    description="Single-source CUDA (sm_75..sm_120), ROCm, Apple Metal 3/4 & 256 MiB iGPU simulator (100/100 kernels, 0B spills). Hits 46.48M env-steps/s on RTX PRO 6000 Blackwell, 2.32M FPS PBR raycasting, and 382× faster E2E RL on 4× H100."
     href="https://phystools.github.io/Chrono/"
   />
   <LinkCard
-    title="Chrono V4.1 — 2.32M FPS PBR Render2Sim2Real, 6-Family Model Zoo & Qwen2.5-VL"
-    description="CUDA/HIP-Graphed SMEM-cached PBR raycasting hitting 2.32M FPS (9.51 GPix/s) rigid & 1.35M FPS mesh on Blackwell, 6/6 CUDA-Graphed Non-PPO families (322× RGB-D, 152.8× VLA, 1.55M/s 1-Step Consistency Flow), and live Qwen2.5-VL-7B Mitsuba 3 evaluation (mIoU 0.843, 87.5% QA, 2/2 closed-loop)."
+    title="ChronoEngine v0.1 — Standalone Bare-Metal GPU Compute Core"
+    description="Zero-physics-bloat compute engine behind Chrono: 13/13 zero-spill single-pass ML/AI kernels, ChronoVM single-launch persistent mega-kernel (1.40× on 8-op chains), pure-Python RDNA2 binary encoder (0.0 bit-exact), 8-arch AMDGPU ASM, direct PTX 8.x, 256.5 KB drop-in CUDA/HIP shim & Vulkan 1.4 compute queues."
+    href="https://github.com/phystools/ChronoEngine"
+  />
+  <LinkCard
+    title="Chrono V4.1/V4.2 — 2.32M FPS PBR Render2Sim2Real, 6-Family Zoo & Qwen2.5-VL"
+    description="CUDA/HIP-Graphed SMEM-cached PBR raycasting hitting 2.32M FPS rigid & 1.35M FPS mesh on Blackwell, 6/6 CUDA-Graphed Non-PPO families (322× RGB-D, 152.8× VLA, 1.55M/s 1-Step Consistency Flow), and live Qwen2.5-VL-7B Mitsuba 3 evaluation."
     href="https://phystools.github.io/Chrono/guides/v4-render2sim2real/"
   />
   <LinkCard
@@ -43,18 +50,13 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
     description="Coupled 2×2 Stable Neo-Hookean XPBD soft bodies (21.82M tet-steps/s on T4, 0/8,640 residual inversions across 64 rigids), ISA-aerodynamic dihedral cloth (25.90M tri-steps/s), warp-reduced 2-way rigid coupling, and 213 zero-sorry Lean 4 proofs."
     href="https://phystools.github.io/Chrono/guides/v3-soft-body-and-cloth/"
   />
-  <LinkCard
-    title="9-Silicon Architecture Audit & Shipped V4.1 P0 Wave"
-    description="All 6/6 audit defects fixed (D1–D6, incl. M3–M5 .metallib & D5 masked resets), -34.4% humanoid physics VRAM, L2 persistence pinning, and P1/P2 optimization roadmaps across all 9 GPU & accelerator silicon families."
-    href="https://phystools.github.io/Chrono/guides/architecture-audit/"
-  />
 </CardGrid>
 
 ## Engineering Principles &amp; Architecture
 
 <CardGrid>
-  <Card title="True Multi-Vendor Silicon (87/87 ABI)" icon="rocket">
-    Single-source GPU kernels targeting NVIDIA CUDA (`sm_75..sm_120`), AMD ROCm (RDNA2/3/4, CDNA, APUs), and Apple Silicon Metal 3/4 with **`87/87` cross-backend ABI parity** and **`0 bytes` register spills**.
+  <Card title="True Multi-Vendor Silicon (100/100 ABI)" icon="rocket">
+    Single-source GPU kernels targeting NVIDIA CUDA (`sm_75..sm_120`), AMD ROCm (RDNA2/3/4, CDNA, APUs), Apple Silicon Metal 3/4, and Vulkan 1.4 with **`100/100` cross-backend ABI parity** (`13/13` standalone in `ChronoEngine`) and **`0 bytes` register spills**.
   </Card>
   <Card title="Machine-Checked Physics &amp; Optics (213 Lean 4 Proofs)" icon="approve-check">
     Dual-fidelity `--light`/`--accurate` rigid contacts, motors, ISA aerodynamics, Stable Neo-Hookean hyperelasticity, XPBD convergence, two-way momentum conservation, pinhole optics, Reinhard tone mapping, and convex action ensembling — all formally proved with **`0 sorry`**.

@@ -11,7 +11,8 @@ All open-source projects under **[phystools](https://github.com/phystools)** sha
 
 | Project | Focus | Release | Documentation | Repository |
 |---|---|---|---|---|
-| **Chrono** | Multi-Vendor GPU Rigid, Soft-Body, Cloth &amp; PBR Render2Sim2Real Physics, 1-Line Multi-Sim Conversion &amp; Zero-Copy 6-Family Embodied-AI SDK | `v4.1-alpha` | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
+| **Chrono** | Multi-Vendor GPU Rigid, Soft-Body, Cloth &amp; PBR Render2Sim2Real Physics, 1-Line Multi-Sim Conversion &amp; Zero-Copy 6-Family Embodied-AI SDK | `v4.2.0` | [phystools.github.io/Chrono](https://phystools.github.io/Chrono/) | [phystools/Chrono](https://github.com/phystools/Chrono) |
+| **ChronoEngine** | Standalone Bare-Metal GPU Compute Core: 13/13 Zero-Spill Single-Pass ML Kernels, `ChronoVM` Persistent Mega-Kernel, Pure-Python RDNA2 &amp; PTX ISA Emitters, `256.5 KB` Drop-In CUDA/HIP Shim &amp; Vulkan 1.4 Compute Queues | `v0.1.0` | [ChronoEngine README](https://github.com/phystools/ChronoEngine#readme) | [phystools/ChronoEngine](https://github.com/phystools/ChronoEngine) |
 
 ## 1-Click Google Colab Demos
 
@@ -33,10 +34,12 @@ All open-source projects under **[phystools](https://github.com/phystools)** sha
   <LinkCard title="Advanced & Porting Guide (PhysX / Newton / Brax)" description="Lossless compression layouts, per-silicon tuning matrix, and 1-line migration from PhysX USD, Newton/Warp, MuJoCo-Warp, Brax, rsl_rl & Isaac Lab." href="https://phystools.github.io/Chrono/guides/advanced/" />
   <LinkCard title="Benchmarks & Community GPU Leaderboard" description="Verified throughput across RTX PRO 6000 Blackwell (46.48M/s physics & 2.32M FPS render), L4 (14.29M/s), 1×/4× H100, A100, RX 6800S & Tesla T4." href="https://phystools.github.io/Chrono/leaderboard/" />
   <LinkCard title="Chrono Studio (GUI & CLI)" description="Visual inspector, pipeline translator, bench CSV motor Sys-ID, ONNX exporter, and live Sim2Sim parity checker." href="https://phystools.github.io/Chrono/guides/studio/" />
-  <LinkCard title="AI Agents & C-ABI Reference" description="Machine-readable SDK signatures, env vars, and 87/87 cross-backend lockstep invariants." href="https://phystools.github.io/Chrono/reference/agent-guide/" />
+  <LinkCard title="AI Agents & C-ABI Reference" description="Machine-readable SDK signatures, env vars, and 100/100 cross-backend lockstep invariants." href="https://phystools.github.io/Chrono/reference/agent-guide/" />
 </CardGrid>
 
-## Release History (V2.1 → V4.1)
+## Release History (V2.1 → V4.2 &amp; ChronoEngine v0.1)
+
+- **V4.2 &amp; ChronoEngine v0.1 (Shipped):** Expanded to **`100/100` zero-spill kernels** (`13/13` standalone in **[`phystools/ChronoEngine`](https://github.com/phystools/ChronoEngine)**): 12 single-pass minimal-R/W ML/AI kernels (`ChronoMLOps`), **`ChronoVM`** single-launch persistent bytecode mega-kernel (`1.40×` GPU speedup on 8 chained ops, `46` VGPR / `96 B` LDS), **`Chrono-ASM`** zero-compiler pure-Python RDNA2 binary `.hsaco` encoder (`0.0` bit-exact live on RX 6800S) + 8-arch AMDGPU ASM + direct PTX 8.x (`sm_75..sm_120`), **`256.5 KB`** drop-in CUDA/HIP shim + live Vulkan 1.4 compute queues, `ChronoHybridAutogradBridge`, `DualGpuPipeline` + `PinnedRingPrefetcher`, and `CHRONO_FAST_FP64` + WDDM `250 ms` non-stall sync guardrails.
 
 - **V2.1 (Shipped):** Many-contact Delassus tier &amp; overflow hardening (`4..44` contacts/env), RTX PRO 6000 Blackwell (`sm_120`) roofline support (`46.48M` env-steps/s), and 1-line **PhysX USD / Newton / MuJoCo-Warp / Brax** importers.
 - **V3.0 (Shipped):** Lean-verified matrix-free GPU **Stable Neo-Hookean soft bodies** (`21.82M` tet-steps/s) &amp; **ISA-aerodynamic cloth** (`25.90M` tri-steps/s) with interleaved XPBD contact projection, exact two-way rigid coupling, and PhysX Deformable USD / Newton soft-body importers.
