@@ -56,8 +56,8 @@ export default defineConfig({
           label: 'Chrono Docs',
           collapsed: false,
           items: [
-            { label: 'Chrono Overview (v4.2.2) ↗', link: 'https://phystools.github.io/Chrono/' },
-            { label: 'ChronoEngine (v0.1.2) ↗', link: 'https://github.com/phystools/ChronoEngine' },
+            { label: 'Chrono Overview (v4.2.3) ↗', link: 'https://phystools.github.io/Chrono/' },
+            { label: 'ChronoEngine (v0.1.3) ↗', link: 'https://github.com/phystools/ChronoEngine' },
             { label: "Beginner's Guide & Conversion ↗", link: 'https://phystools.github.io/Chrono/guides/beginner/' },
             { label: 'V4.1 Render2Sim2Real & Model Zoo ↗', link: 'https://phystools.github.io/Chrono/guides/v4-render2sim2real/' },
             { label: '9-Silicon Architecture Audit ↗', link: 'https://phystools.github.io/Chrono/guides/architecture-audit/' },
