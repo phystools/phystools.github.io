@@ -6,7 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'phystools',
-      description: 'Hardware-roofline GPU rigid, soft-body, cloth & Render2Sim2Real physics simulators and zero-copy embodied-AI toolchains.',
+      description: 'Hardware-roofline GPU rigid, soft-body, cloth & Render2Sim2Real physics simulators, bare-metal pure-compute ML/ISA engines, and zero-copy embodied-AI toolchains.',
       logo: {
         light: './src/assets/phystools-lockup-light.svg',
         dark: './src/assets/phystools-lockup-dark.svg',
@@ -56,7 +56,8 @@ export default defineConfig({
           label: 'Chrono Docs',
           collapsed: false,
           items: [
-            { label: 'Chrono Overview ↗', link: 'https://phystools.github.io/Chrono/' },
+            { label: 'Chrono Overview (v4.2.2) ↗', link: 'https://phystools.github.io/Chrono/' },
+            { label: 'ChronoEngine (v0.1.2) ↗', link: 'https://github.com/phystools/ChronoEngine' },
             { label: "Beginner's Guide & Conversion ↗", link: 'https://phystools.github.io/Chrono/guides/beginner/' },
             { label: 'V4.1 Render2Sim2Real & Model Zoo ↗', link: 'https://phystools.github.io/Chrono/guides/v4-render2sim2real/' },
             { label: '9-Silicon Architecture Audit ↗', link: 'https://phystools.github.io/Chrono/guides/architecture-audit/' },
